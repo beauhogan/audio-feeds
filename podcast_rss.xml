@@ -81,6 +81,16 @@
       <pubDate>Thu, 30 Apr 2026 18:37:34 GMT</pubDate>
       <itunes:image href="https://ia600301.us.archive.org/26/items/chop_20251014/chop.jpg"/>
     </item>
+
+    <!-- Episode 8 -->
+    <item>
+      <title>The military implications of tinder, The era of jesters is upon us, Hating AI for environmental reasons is performative</title>
+      <description>Other topics: Walkability is extracted and sold back to you, the cost of never doing the thing, Love Island's shifting beauty standard</description>
+      <enclosure url="https://ia800400.us.archive.org/32/items/0704_20260706/0704.mp3" length="157286400" type="audio/mpeg"/>
+      <guid>https://ia800400.us.archive.org/32/items/0704_20260706/0704.mp3</guid>
+      <pubDate>Tue, 07 Jul 2026 04:37:35 GMT</pubDate>
+      <itunes:image href="https://ia600301.us.archive.org/26/items/chop_20251014/chop.jpg"/>
+    </item>
     
   </channel>
 </rss>
