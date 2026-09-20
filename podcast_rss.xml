@@ -91,6 +91,16 @@
       <pubDate>Tue, 07 Jul 2026 04:37:35 GMT</pubDate>
       <itunes:image href="https://ia600301.us.archive.org/26/items/chop_20251014/chop.jpg"/>
     </item>
+
+ <!-- Episode 9 -->
+    <item>
+      <title>Woah Vicky and the divine genius of lolcows, Why the military needs ironic distance, Video essayists need to be stopped</title>
+      <description>Another great episode</description>
+      <enclosure url="https://ia903208.us.archive.org/22/items/0918_20260919/0918.mp3" length="357354701" type="audio/mpeg"/>
+      <guid>https://ia903208.us.archive.org/22/items/0918_20260919/0918.mp3</guid>
+      <pubDate>Sun, 20 Sep 2026 00:15:23 GMT</pubDate>
+      <itunes:image href="https://ia600301.us.archive.org/26/items/chop_20251014/chop.jpg"/>
+    </item>
     
   </channel>
 </rss>
